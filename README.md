@@ -11,6 +11,7 @@
 ![MCP](https://img.shields.io/badge/MCP-stdio%20server-6E56CF)
 ![Tools](https://img.shields.io/badge/tools-5-0A7EA4)
 ![Sources](https://img.shields.io/badge/sources-11-E8590C)
+![License](https://img.shields.io/badge/license-MIT-2EA043)
 
 </div>
 
@@ -355,3 +356,9 @@ scripts/sketchfab-mock.ts  local stand-in for the Sketchfab API used by the smok
 - CMU's search matches one keyword against trial descriptions, so research tries each subject word alone.
 - Draco or Meshopt compressed glTF files need Blender for analysis.
 - dotLottie archives must be unzipped first.
+
+## License
+
+The code is released under the [MIT License](LICENSE).
+
+That license covers AssetSeeker itself. Every asset it finds keeps its own license, which research and `manifest.json` record per asset.

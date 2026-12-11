@@ -2,6 +2,7 @@
   "name": "assetseeker-mcp-server",
   "version": "0.1.0",
   "description": "MCP server that researches creative assets against a brief, verifies them, downloads them with license evidence, and writes generation prompts for gaps",
+  "license": "MIT",
   "type": "module",
   "bin": { "assetseeker-mcp-server": "dist/index.js" },
   "files": ["dist", "blender"],
