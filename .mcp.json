@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "assetseeker": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "env": {
+        "PEXELS_API_KEY": "${PEXELS_API_KEY:-}"
+      }
+    }
+  }
+}
